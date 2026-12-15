@@ -11,6 +11,13 @@ recognisable late-night beats — the repeat visit, the disappointed
 sigh into the fridge light, and eating shredded cheese over the sink
 — then lands on the fridge's slightly needy grievance on behalf of
 the food that keeps getting passed over: the pickles.
+
+Revision note: on a second read I kept the entry exactly as it was,
+because its joke depends on that final displaced complaint arriving
+without setup. The only change here is clearer documentation of why
+the sigh and the sink-cheese detail earn their place: they prove the
+owner came for comfort, not hunger, which is what makes the pickles'
+hurt feelings land.
 """
 
 import os

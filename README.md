@@ -24,7 +24,9 @@ entered in make.fun's "The Fridge Texts at 3AM" bounty.
   that gets passed over every visit. That displaced grievance is the
   surprise turn, and the line stops there instead of explaining it.
 - **Tight** — one line, lowercase text-message voice, well inside the
-  160-character gate.
+  160-character gate. Revisiting the draft, I left the wording untouched
+  because trimming any beat would blunt the build from repeat visit to
+  the pickles' complaint.
 
 ## How to run
 
